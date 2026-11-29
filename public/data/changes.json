@@ -1,8 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T19:31:38.692Z",
+  "updatedAt": "2026-11-29T05:31:55.880Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-11-29T05:31:55.880Z",
+      "type": "price",
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "message": "Gemini 4 Argon price changed from $2/$10 to $4/$20 per 1M tokens.",
+      "field": "price",
+      "from": {
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1,
+        "blended": 4
+      },
+      "to": {
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2,
+        "blended": 8
+      }
+    },
     {
       "at": "2026-11-26T06:47:19.856Z",
       "type": "added",
