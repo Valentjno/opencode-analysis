@@ -1,8 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T06:04:35.479Z",
+  "updatedAt": "2026-12-01T00:59:12.771Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-01T00:59:12.771Z",
+      "type": "added",
+      "id": "step-5",
+      "name": "Step 5",
+      "message": "Step 5 was added to Go."
+    },
+    {
+      "at": "2026-12-01T00:59:12.771Z",
+      "type": "added",
+      "id": "hy4-flash",
+      "name": "Hy4 flash",
+      "message": "Hy4 flash was added to Go."
+    },
+    {
+      "at": "2026-12-01T00:59:12.771Z",
+      "type": "removed",
+      "id": "step-5-preview",
+      "name": "Step 5 Preview",
+      "message": "Step 5 Preview was removed."
+    },
+    {
+      "at": "2026-12-01T00:59:12.771Z",
+      "type": "removed",
+      "id": "hungerg-free",
+      "name": "HungerG Free",
+      "message": "HungerG Free was removed."
+    },
+    {
+      "at": "2026-12-01T00:59:12.771Z",
+      "type": "removed",
+      "id": "kimi-k2.7-code",
+      "name": "Kimi K2.7 Code",
+      "message": "Kimi K2.7 Code was removed."
+    },
     {
       "at": "2026-11-29T05:31:55.880Z",
       "type": "price",
