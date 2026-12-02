@@ -1,8 +1,52 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T00:59:12.771Z",
+  "updatedAt": "2026-12-02T10:05:03.902Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-02T10:05:03.902Z",
+      "type": "allowance",
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "message": "Gemini 4 Argon Go monthly allowance changed from $30 to $15.",
+      "field": "monthly.go",
+      "from": 30,
+      "to": 15
+    },
+    {
+      "at": "2026-12-02T10:05:03.902Z",
+      "type": "requests",
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "message": "Gemini 4 Argon Go rate allowance changed from 566 to 142 requests / 5h.",
+      "field": "requests5h.go",
+      "from": 566,
+      "to": 142
+    },
+    {
+      "at": "2026-12-02T10:05:03.902Z",
+      "type": "requests",
+      "id": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "message": "Kimi K3.1 Pro Go rate allowance changed from 147 to 588 requests / 5h.",
+      "field": "requests5h.go",
+      "from": 147,
+      "to": 588
+    },
+    {
+      "at": "2026-12-02T10:05:03.902Z",
+      "type": "added",
+      "id": "beam-contributor",
+      "name": "Beam Contributor",
+      "message": "Beam Contributor was added to Go."
+    },
+    {
+      "at": "2026-12-02T10:05:03.902Z",
+      "type": "removed",
+      "id": "beam-free",
+      "name": "Beam Free",
+      "message": "Beam Free was removed."
+    },
     {
       "at": "2026-12-01T00:59:12.771Z",
       "type": "added",
