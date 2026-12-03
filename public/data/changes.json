@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T10:05:03.902Z",
+  "updatedAt": "2026-12-03T14:27:16.997Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-03T14:27:16.997Z",
+      "type": "added",
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "message": "GLM-5.4 was added to Go."
+    },
     {
       "at": "2026-12-02T10:05:03.902Z",
       "type": "allowance",
