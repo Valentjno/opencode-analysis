@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T14:27:16.997Z",
+  "generatedAt": "2026-12-04T12:53:44.504Z",
   "plans": {
     "go": {
       "name": "Go",
@@ -15,7 +15,7 @@
     "opencodeGo": {
       "url": "https://opencode.ai/inference/go/v1/models",
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "opencodeAll": {
       "url": "https://opencode.ai/inference/v1/models",
@@ -25,24 +25,24 @@
     "goPage": {
       "url": "https://opencode.ai/console/go",
       "ok": true,
-      "rows": 30
+      "rows": 31
     },
     "artificialAnalysis": {
       "url": "https://artificialanalysis.ai/",
       "ok": true,
-      "sitemapSlugs": 553,
-      "matched": 29,
-      "rated": 25
+      "sitemapSlugs": 555,
+      "matched": 30,
+      "rated": 26
     }
   },
   "stats": {
-    "total": 39,
-    "go": 30,
+    "total": 40,
+    "go": 31,
     "free": 11,
     "both": 2,
-    "rated": 25,
+    "rated": 26,
     "unrated": 14,
-    "private": 24,
+    "private": 25,
     "trains": 9,
     "limitedRegions": 3
   },
@@ -61,12 +61,12 @@
     "builder": {
       "slot": "builder",
       "title": "Best cheap builder",
-      "modelId": "qwen4-max",
+      "modelId": "glm-5.4",
       "rule": "Cheaper than the planner and within 10 Intelligence Index points of it; best intelligence per dollar.",
-      "reason": "42.79 Intelligence Index at $2.25 blended per 1M tokens, versus 50.51 at $8 for the planner.",
+      "reason": "41.68 Intelligence Index at $2.15 blended per 1M tokens, versus 50.51 at $8 for the planner.",
       "caveat": null,
-      "intelligenceIndex": 42.79,
-      "blendedPrice": 2.25,
+      "intelligenceIndex": 41.68,
+      "blendedPrice": 2.15,
       "monthlyGo": 15
     },
     "medium": {
@@ -74,7 +74,7 @@
       "title": "Best for medium tasks",
       "modelId": "muse-spark-1.3-contributor",
       "rule": "Highest Intelligence Index among models at or below the median blended price of rated models.",
-      "reason": "36.62 Intelligence Index at $0.125 blended, at or below the rated median of $0.525.",
+      "reason": "36.62 Intelligence Index at $0.125 blended, at or below the rated median of $0.5344.",
       "caveat": "OpenCode lists this model as training on requests. Do not send sensitive data.",
       "intelligenceIndex": 36.62,
       "blendedPrice": 0.125,
@@ -260,7 +260,7 @@
           "HealthBench": 0.4905,
           "HealthBench Professional": 0.5505,
           "AutomationBench": 0.7751,
-          "GDPval": 1634.35,
+          "GDPval": 1636.33,
           "GDP PDF": 0.218,
           "Omniscience": 46.1,
           "Long Context Reasoning": 0.7967,
@@ -269,10 +269,10 @@
         },
         "omniscience": 46.1,
         "contextWindow": 1000000,
-        "outputSpeed": 77.5,
-        "timeToFirstToken": 32.74,
-        "timeToFirstAnswerToken": 32.74,
-        "timePerIntelligenceTask": 1500.58,
+        "outputSpeed": 77.4,
+        "timeToFirstToken": 30.3,
+        "timeToFirstAnswerToken": 30.3,
+        "timePerIntelligenceTask": 1502.53,
         "costPerTask": 7.0616,
         "costPerIntelligenceTask": 7.0616,
         "intelligenceIndexCost": {
@@ -464,7 +464,7 @@
           "CritPt Agentic Hard": 0.495,
           "MMMU-Pro": 0.8387,
           "AutomationBench": 0.733,
-          "GDPval": 1858.14,
+          "GDPval": 1858.34,
           "GDP PDF": 0.314,
           "Omniscience": 29.8667,
           "Long Context Reasoning": 0.8633,
@@ -473,10 +473,10 @@
         },
         "omniscience": 29.87,
         "contextWindow": 1000000,
-        "outputSpeed": 33.1,
-        "timeToFirstToken": 4.08,
-        "timeToFirstAnswerToken": 159.1,
-        "timePerIntelligenceTask": 2182.62,
+        "outputSpeed": 31.4,
+        "timeToFirstToken": 4.01,
+        "timeToFirstAnswerToken": 151.21,
+        "timePerIntelligenceTask": 2301.13,
         "costPerTask": 3.6812,
         "costPerIntelligenceTask": 3.6812,
         "intelligenceIndexCost": {
@@ -675,7 +675,7 @@
           "CritPt Agentic Hard": 0.43,
           "AutomationBench": 0.7256,
           "Enterprise Ops Gym": 0.4852,
-          "GDPval": 1806.49,
+          "GDPval": 1809.72,
           "GDP PDF": 0.262,
           "Omniscience": 27.7,
           "Analyst Agent": 0.4625,
@@ -683,10 +683,10 @@
         },
         "omniscience": 27.7,
         "contextWindow": 983616,
-        "outputSpeed": 87.5,
-        "timeToFirstToken": 4.94,
-        "timeToFirstAnswerToken": 56.19,
-        "timePerIntelligenceTask": 1198.74,
+        "outputSpeed": 90.7,
+        "timeToFirstToken": 3.58,
+        "timeToFirstAnswerToken": 51.12,
+        "timePerIntelligenceTask": 1156.97,
         "costPerTask": 3.2681,
         "costPerIntelligenceTask": 3.2681,
         "intelligenceIndexCost": {
@@ -738,6 +738,186 @@
         "aaPrice": {
           "input": 1.5,
           "output": 4.5
+        },
+        "isOpenWeights": false
+      },
+      "aaStatus": "rated"
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "canonicalId": "zhipuai/glm-5.4",
+      "vendor": "Z.ai",
+      "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+      "family": "glm",
+      "openWeights": false,
+      "releaseDate": "2026-12-03",
+      "lastUpdated": "2026-12-03",
+      "knowledge": null,
+      "access": {
+        "go": true,
+        "free": false,
+        "limitedRegions": false
+      },
+      "pricing": {
+        "input": 1.4,
+        "output": 4.4,
+        "cacheRead": 0.26,
+        "blended": 2.15
+      },
+      "context": 1000000,
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "text",
+          "image/jpeg",
+          "image/png",
+          "application/pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "low",
+            "high",
+            "max"
+          ]
+        },
+        "cache": {
+          "implicit": true
+        },
+        "structured_output": true,
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": true,
+        "effort_updates": false
+      },
+      "go": {
+        "monthly": {
+          "go": 15,
+          "goPlus": 60,
+          "goTeams": 20
+        },
+        "requests5h": {
+          "go": 198,
+          "goPlus": 792,
+          "goUnlimited": false,
+          "goPlusUnlimited": false
+        },
+        "featured": true
+      },
+      "privacy": {
+        "training": false,
+        "zdr": true,
+        "retentionDays": 0,
+        "limitedRegions": false,
+        "source": "OpenCode Go model API",
+        "note": "OpenCode lists this model as zero-retention and not training on requests."
+      },
+      "aaSlug": "glm-5-4",
+      "aa": {
+        "slug": "glm-5-4",
+        "url": "https://artificialanalysis.ai/models/glm-5-4",
+        "variant": "GLM-5.4 (Max)",
+        "suffix": "Max",
+        "effort": "max",
+        "releaseDate": "2026-12-02",
+        "deprecated": false,
+        "deprecatedTo": null,
+        "variants": [
+          {
+            "slug": "glm-5-4",
+            "name": "GLM-5.4 (Max)",
+            "suffix": "Max",
+            "effort": "max",
+            "intelligenceIndex": 41.68,
+            "deprecated": false,
+            "chartDefaultSelected": false
+          }
+        ],
+        "intelligenceIndex": 41.68,
+        "capabilities": {
+          "Finance & Accounting": 50.62,
+          "Strategy & Ops": 52.27,
+          "Legal": 43.47,
+          "Engineering": 48.47,
+          "Economics": 47.18
+        },
+        "evals": {
+          "HLE Diamond": 0.369,
+          "Terminal-Bench Science": 0.2476,
+          "FrontierCode 2.0": 0.2824,
+          "CritPt Agentic Hard": 0.52,
+          "MMMU-Pro": 0.7942,
+          "AutomationBench": 0.6937,
+          "GDP PDF": 0.216,
+          "Omniscience": 17.2
+        },
+        "omniscience": 17.2,
+        "contextWindow": 1000000,
+        "outputSpeed": 83.6,
+        "timeToFirstToken": 2.43,
+        "timeToFirstAnswerToken": 31.36,
+        "timePerIntelligenceTask": 949.74,
+        "costPerTask": 5.0825,
+        "costPerIntelligenceTask": 5.0825,
+        "intelligenceIndexCost": {
+          "total": 3497.153258464567,
+          "input": 2956.907983664567,
+          "nonCacheInput": 23.195142599999997,
+          "cacheRead": 2634.826895437906,
+          "cacheWrite": 298.88594562666077,
+          "output": 540.2452748000001,
+          "reasoning": 425.9805836,
+          "answer": 114.26469120000002
+        },
+        "intelligenceIndexOutputTokensPerTask": {
+          "reasoning": 47320.690684555026,
+          "answer": 32052.170954680245,
+          "output": 79372.86163923527
+        },
+        "canonicalTokens": {
+          "input": 10364007518,
+          "output": 122783017,
+          "answer": 25969248,
+          "reasoning": 96813769
+        },
+        "openness": null,
+        "opennessIndex": null,
+        "parameters": null,
+        "activeParameters": null,
+        "licenseName": null,
+        "licenseUrl": null,
+        "weightsSourceUrl": null,
+        "openSourceCategorization": "proprietary",
+        "performanceDataSource": {
+          "type": "firstParty",
+          "providerName": "Z AI"
+        },
+        "priceDataSource": {
+          "type": "firstParty",
+          "providerName": "Z AI"
+        },
+        "priceBlended": {
+          "blended0To3To1": 2.15,
+          "blended7To2To1": 0.9019999999999999,
+          "blended0To1To1": 2.9000000000000004,
+          "blended100To1To1": 0.3117647058823529,
+          "blended0To100To1": 1.4297029702970299
+        },
+        "cacheHitPrice": 0.26,
+        "cacheHitDiscountPercent": 0.8142857142857143,
+        "aaPrice": {
+          "input": 1.4,
+          "output": 4.4
         },
         "isOpenWeights": false
       },
@@ -856,10 +1036,10 @@
         },
         "omniscience": 32.13,
         "contextWindow": 1000000,
-        "outputSpeed": 111,
-        "timeToFirstToken": 2.44,
-        "timeToFirstAnswerToken": 28.56,
-        "timePerIntelligenceTask": 479.25,
+        "outputSpeed": 112,
+        "timeToFirstToken": 2.32,
+        "timeToFirstAnswerToken": 26.41,
+        "timePerIntelligenceTask": 474.68,
         "costPerTask": 1.4779,
         "costPerIntelligenceTask": 1.4779,
         "intelligenceIndexCost": {
@@ -1061,10 +1241,10 @@
         },
         "omniscience": 22.4,
         "contextWindow": 1000000,
-        "outputSpeed": 100.4,
-        "timeToFirstToken": 31.08,
-        "timeToFirstAnswerToken": 31.08,
-        "timePerIntelligenceTask": 907.4,
+        "outputSpeed": 92.6,
+        "timeToFirstToken": 20.09,
+        "timeToFirstAnswerToken": 20.09,
+        "timePerIntelligenceTask": 983.53,
         "costPerTask": 2.3858,
         "costPerIntelligenceTask": 2.3858,
         "intelligenceIndexCost": {
@@ -1281,7 +1461,7 @@
           "HealthBench": 0.5848,
           "HealthBench Professional": 0.5836,
           "AutomationBench": 0.3541,
-          "GDPval": 1628.71,
+          "GDPval": 1629.39,
           "GDP PDF": 0.208,
           "Omniscience": 12.3,
           "Long Context Reasoning": 0.8267,
@@ -1290,10 +1470,10 @@
         },
         "omniscience": 12.3,
         "contextWindow": 1000000,
-        "outputSpeed": 249.6,
-        "timeToFirstToken": 189.43,
-        "timeToFirstAnswerToken": 189.43,
-        "timePerIntelligenceTask": 905.19,
+        "outputSpeed": 247.5,
+        "timeToFirstToken": 177.38,
+        "timeToFirstAnswerToken": 177.38,
+        "timePerIntelligenceTask": 913.17,
         "costPerTask": 0.411,
         "costPerIntelligenceTask": 0.411,
         "intelligenceIndexCost": {
@@ -1488,7 +1668,7 @@
           "HealthBench Professional": 0.5578,
           "AutomationBench": 0.6556,
           "ITBench SRE": 0.4208,
-          "GDPval": 1716.24,
+          "GDPval": 1719.13,
           "GDP PDF": 0.2,
           "Omniscience": 31.2333,
           "Long Context Reasoning": 0.7667,
@@ -1497,10 +1677,10 @@
         },
         "omniscience": 31.23,
         "contextWindow": 500000,
-        "outputSpeed": 83.1,
-        "timeToFirstToken": 47.52,
-        "timeToFirstAnswerToken": 47.52,
-        "timePerIntelligenceTask": 1257.2,
+        "outputSpeed": 85.8,
+        "timeToFirstToken": 43.78,
+        "timeToFirstAnswerToken": 43.78,
+        "timePerIntelligenceTask": 1218.54,
         "costPerTask": 7.7715,
         "costPerIntelligenceTask": 7.7715,
         "intelligenceIndexCost": {
@@ -1674,10 +1854,10 @@
         },
         "omniscience": 5.4,
         "contextWindow": 1048576,
-        "outputSpeed": 97.9,
-        "timeToFirstToken": 2.76,
-        "timeToFirstAnswerToken": 87.94,
-        "timePerIntelligenceTask": 796.96,
+        "outputSpeed": 96.3,
+        "timeToFirstToken": 2.72,
+        "timeToFirstAnswerToken": 81.01,
+        "timePerIntelligenceTask": 810.98,
         "costPerTask": 1.0311,
         "costPerIntelligenceTask": 1.0311,
         "intelligenceIndexCost": {
@@ -1853,10 +2033,10 @@
         },
         "omniscience": 5.4,
         "contextWindow": 1048576,
-        "outputSpeed": 97.9,
-        "timeToFirstToken": 2.76,
-        "timeToFirstAnswerToken": 87.94,
-        "timePerIntelligenceTask": 796.96,
+        "outputSpeed": 96.3,
+        "timeToFirstToken": 2.72,
+        "timeToFirstAnswerToken": 81.01,
+        "timePerIntelligenceTask": 810.98,
         "costPerTask": 1.0311,
         "costPerIntelligenceTask": 1.0311,
         "intelligenceIndexCost": {
@@ -2055,7 +2235,7 @@
           "AutomationBench": 0.5619,
           "Enterprise Ops Gym": 0.4763,
           "ITBench SRE": 0.4025,
-          "GDPval": 1674.68,
+          "GDPval": 1678.02,
           "GDP PDF": 0.228,
           "Omniscience": 10.4667,
           "Long Context Reasoning": 0.8033,
@@ -2065,10 +2245,10 @@
         },
         "omniscience": 10.47,
         "contextWindow": 983616,
-        "outputSpeed": 60.3,
-        "timeToFirstToken": 3.47,
-        "timeToFirstAnswerToken": 84.16,
-        "timePerIntelligenceTask": 2833.05,
+        "outputSpeed": 58.8,
+        "timeToFirstToken": 3.5,
+        "timeToFirstAnswerToken": 74.92,
+        "timePerIntelligenceTask": 2907.82,
         "costPerTask": 10.0285,
         "costPerIntelligenceTask": 10.0285,
         "intelligenceIndexCost": {
@@ -2270,10 +2450,10 @@
         },
         "omniscience": 0.9,
         "contextWindow": 1000000,
-        "outputSpeed": 162.2,
+        "outputSpeed": 160,
         "timeToFirstToken": 0.9,
-        "timeToFirstAnswerToken": 42.7,
-        "timePerIntelligenceTask": 856.96,
+        "timeToFirstAnswerToken": 40.02,
+        "timePerIntelligenceTask": 868.56,
         "costPerTask": 0.6021,
         "costPerIntelligenceTask": 0.6021,
         "intelligenceIndexCost": {
@@ -2469,10 +2649,10 @@
         },
         "omniscience": 0.9,
         "contextWindow": 1000000,
-        "outputSpeed": 162.2,
+        "outputSpeed": 160,
         "timeToFirstToken": 0.9,
-        "timeToFirstAnswerToken": 42.7,
-        "timePerIntelligenceTask": 856.96,
+        "timeToFirstAnswerToken": 40.02,
+        "timePerIntelligenceTask": 868.56,
         "costPerTask": 0.6021,
         "costPerIntelligenceTask": 0.6021,
         "intelligenceIndexCost": {
@@ -2665,7 +2845,7 @@
           "AutomationBench": 0.622,
           "Enterprise Ops Gym": 0.3644,
           "ITBench SRE": 0.4608,
-          "GDPval": 1654.49,
+          "GDPval": 1657.49,
           "GDP PDF": 0.112,
           "Omniscience": 6.0333,
           "Long Context Reasoning": 0.7967,
@@ -2673,10 +2853,10 @@
         },
         "omniscience": 6.03,
         "contextWindow": 1000000,
-        "outputSpeed": 81.3,
-        "timeToFirstToken": 1.89,
-        "timeToFirstAnswerToken": 71.39,
-        "timePerIntelligenceTask": 1463.02,
+        "outputSpeed": 83.7,
+        "timeToFirstToken": 1.65,
+        "timeToFirstAnswerToken": 56.37,
+        "timePerIntelligenceTask": 1421.7,
         "costPerTask": 5.0093,
         "costPerIntelligenceTask": 5.0093,
         "intelligenceIndexCost": {
@@ -2861,7 +3041,7 @@
           "CritPt": 0.2657,
           "CritPt Agentic Hard": 0.34,
           "AutomationBench": 0.5862,
-          "GDPval": 1690.23,
+          "GDPval": 1693.6,
           "GDP PDF": 0.192,
           "Omniscience": -4.4667,
           "Long Context Reasoning": 0.8633,
@@ -2870,10 +3050,10 @@
         },
         "omniscience": -4.47,
         "contextWindow": 1000000,
-        "outputSpeed": 49.2,
-        "timeToFirstToken": 4.27,
-        "timeToFirstAnswerToken": 46.22,
-        "timePerIntelligenceTask": 2458.95,
+        "outputSpeed": 48.1,
+        "timeToFirstToken": 4.04,
+        "timeToFirstAnswerToken": 43.13,
+        "timePerIntelligenceTask": 2516.19,
         "costPerTask": 0.2572,
         "costPerIntelligenceTask": 0.2572,
         "intelligenceIndexCost": {
@@ -2959,7 +3139,7 @@
         "blended": 0.2625
       },
       "context": 1000000,
-      "maxOutput": 512000,
+      "maxOutput": 524288,
       "modalities": {
         "input": [
           "text",
@@ -3060,7 +3240,7 @@
           "CritPt Agentic Hard": 0.325,
           "MMMU-Pro": 0.7913,
           "AutomationBench": 0.7252,
-          "GDPval": 1466.18,
+          "GDPval": 1469.5,
           "GDP PDF": 0.208,
           "Omniscience": -6.4,
           "Long Context Reasoning": 0.7967,
@@ -3068,10 +3248,10 @@
         },
         "omniscience": -6.4,
         "contextWindow": 1000000,
-        "outputSpeed": 114.7,
+        "outputSpeed": 120.2,
         "timeToFirstToken": 1.55,
-        "timeToFirstAnswerToken": 54.87,
-        "timePerIntelligenceTask": 1206.54,
+        "timeToFirstAnswerToken": 51.21,
+        "timePerIntelligenceTask": 1151.12,
         "costPerTask": 0.492,
         "costPerIntelligenceTask": 0.492,
         "intelligenceIndexCost": {
@@ -3304,7 +3484,7 @@
           "HealthBench": 0.5458,
           "HealthBench Professional": 0.6189,
           "AutomationBench": 0.5317,
-          "GDPval": 1443.87,
+          "GDPval": 1445.81,
           "GDP PDF": 0.228,
           "Omniscience": -8.2667,
           "Long Context Reasoning": 0.8333,
@@ -3313,10 +3493,10 @@
         },
         "omniscience": -8.27,
         "contextWindow": 1000000,
-        "outputSpeed": 143.1,
-        "timeToFirstToken": 53.62,
-        "timeToFirstAnswerToken": 53.62,
-        "timePerIntelligenceTask": 526.3,
+        "outputSpeed": 139.8,
+        "timeToFirstToken": 51.35,
+        "timeToFirstAnswerToken": 51.35,
+        "timePerIntelligenceTask": 538.46,
         "costPerTask": 0.152,
         "costPerIntelligenceTask": 0.152,
         "intelligenceIndexCost": {
@@ -3497,7 +3677,7 @@
           "AutomationBench": 0.6037,
           "Enterprise Ops Gym": 0.3321,
           "ITBench SRE": 0.5124,
-          "GDPval": 1649.21,
+          "GDPval": 1651,
           "GDP PDF": 0.154,
           "Omniscience": 0.6667,
           "Long Context Reasoning": 0.8,
@@ -3506,10 +3686,10 @@
         },
         "omniscience": 0.67,
         "contextWindow": 1000000,
-        "outputSpeed": 54.3,
-        "timeToFirstToken": 2.75,
-        "timeToFirstAnswerToken": 106.45,
-        "timePerIntelligenceTask": 2472.87,
+        "outputSpeed": 53.1,
+        "timeToFirstToken": 2.53,
+        "timeToFirstAnswerToken": 102.73,
+        "timePerIntelligenceTask": 2527.15,
         "costPerTask": 0.5833,
         "costPerIntelligenceTask": 0.5833,
         "intelligenceIndexCost": {
@@ -3695,17 +3875,17 @@
           "CritPt Agentic Hard": 0.295,
           "MMMU-Pro": 0.7306,
           "AutomationBench": 0.6405,
-          "GDPval": 1615.65,
+          "GDPval": 1619.33,
           "GDP PDF": 0.09,
           "Omniscience": -10.8333,
           "Long Context Reasoning": 0.7433
         },
         "omniscience": -10.83,
         "contextWindow": 1000000,
-        "outputSpeed": 35.1,
-        "timeToFirstToken": 4,
-        "timeToFirstAnswerToken": 29.66,
-        "timePerIntelligenceTask": 3759.96,
+        "outputSpeed": 33.1,
+        "timeToFirstToken": 4.23,
+        "timeToFirstAnswerToken": 26.12,
+        "timePerIntelligenceTask": 3980.96,
         "costPerTask": 0.1285,
         "costPerIntelligenceTask": 0.1285,
         "intelligenceIndexCost": {
@@ -3878,17 +4058,17 @@
           "CritPt Agentic Hard": 0.295,
           "MMMU-Pro": 0.7306,
           "AutomationBench": 0.6405,
-          "GDPval": 1615.65,
+          "GDPval": 1619.33,
           "GDP PDF": 0.09,
           "Omniscience": -10.8333,
           "Long Context Reasoning": 0.7433
         },
         "omniscience": -10.83,
         "contextWindow": 1000000,
-        "outputSpeed": 35.1,
-        "timeToFirstToken": 4,
-        "timeToFirstAnswerToken": 29.66,
-        "timePerIntelligenceTask": 3759.96,
+        "outputSpeed": 33.1,
+        "timeToFirstToken": 4.23,
+        "timeToFirstAnswerToken": 26.12,
+        "timePerIntelligenceTask": 3980.96,
         "costPerTask": 0.1285,
         "costPerIntelligenceTask": 0.1285,
         "intelligenceIndexCost": {
@@ -4123,7 +4303,7 @@
           "AutomationBench": 0.5021,
           "Enterprise Ops Gym": 0.4082,
           "ITBench SRE": 0.4032,
-          "GDPval": 1469.51,
+          "GDPval": 1472.23,
           "GDP PDF": 0.24,
           "Omniscience": -17.0667,
           "Long Context Reasoning": 0.8367,
@@ -4131,10 +4311,10 @@
         },
         "omniscience": -17.07,
         "contextWindow": 1000000,
-        "outputSpeed": 89.4,
-        "timeToFirstToken": 69.22,
-        "timeToFirstAnswerToken": 69.22,
-        "timePerIntelligenceTask": 659.81,
+        "outputSpeed": 83.5,
+        "timeToFirstToken": 73.49,
+        "timeToFirstAnswerToken": 73.49,
+        "timePerIntelligenceTask": 706.62,
         "costPerTask": 0.3313,
         "costPerIntelligenceTask": 0.3313,
         "intelligenceIndexCost": {
@@ -4325,17 +4505,17 @@
           "Tau Banking": 0.3959,
           "AutomationBench": 0.5671,
           "Enterprise Ops Gym": 0.496,
-          "GDPval": 1455.09,
+          "GDPval": 1459.25,
           "GDP PDF": 0.114,
           "Omniscience": -6.3667,
           "Long Context Reasoning": 0.8033
         },
         "omniscience": -6.37,
         "contextWindow": 1000000,
-        "outputSpeed": 75.7,
-        "timeToFirstToken": 2.78,
-        "timeToFirstAnswerToken": 79.46,
-        "timePerIntelligenceTask": 1303.72,
+        "outputSpeed": 73.9,
+        "timeToFirstToken": 2.67,
+        "timeToFirstAnswerToken": 66.18,
+        "timePerIntelligenceTask": 1336.56,
         "costPerTask": 1.7691,
         "costPerIntelligenceTask": 1.7691,
         "intelligenceIndexCost": {
@@ -4522,7 +4702,7 @@
           "MMMU-Pro": 0.7855,
           "AutomationBench": 0.2125,
           "Enterprise Ops Gym": 0.3211,
-          "GDPval": 1249.99,
+          "GDPval": 1252.84,
           "GDP PDF": 0.098,
           "Omniscience": -5.5,
           "Long Context Reasoning": 0.83,
@@ -4530,10 +4710,10 @@
         },
         "omniscience": -5.5,
         "contextWindow": 1000000,
-        "outputSpeed": 86.1,
-        "timeToFirstToken": 1.77,
-        "timeToFirstAnswerToken": 69,
-        "timePerIntelligenceTask": 1068.19,
+        "outputSpeed": 90.5,
+        "timeToFirstToken": 1.81,
+        "timeToFirstAnswerToken": 64.32,
+        "timePerIntelligenceTask": 1016.18,
         "costPerTask": 1.291,
         "costPerIntelligenceTask": 1.291,
         "intelligenceIndexCost": {
@@ -4737,17 +4917,17 @@
           "Tau Banking": 0.4165,
           "MMMU-Pro": 0.785,
           "AutomationBench": 0.4926,
-          "GDPval": 1135.99,
+          "GDPval": 1139.52,
           "GDP PDF": 0.186,
           "Omniscience": -1.7,
           "Long Context Reasoning": 0.7933
         },
         "omniscience": -1.7,
         "contextWindow": 1048576,
-        "outputSpeed": 34.9,
-        "timeToFirstToken": 5.12,
-        "timeToFirstAnswerToken": 6.01,
-        "timePerIntelligenceTask": 1137.22,
+        "outputSpeed": 34.4,
+        "timeToFirstToken": 4.73,
+        "timeToFirstAnswerToken": 6.25,
+        "timePerIntelligenceTask": 1152.91,
         "costPerTask": 2.3688,
         "costPerIntelligenceTask": 2.3688,
         "intelligenceIndexCost": {
@@ -4922,10 +5102,10 @@
         },
         "omniscience": -2.87,
         "contextWindow": 1000000,
-        "outputSpeed": 333.8,
-        "timeToFirstToken": 0.88,
-        "timeToFirstAnswerToken": 9.83,
-        "timePerIntelligenceTask": 244,
+        "outputSpeed": 329.1,
+        "timeToFirstToken": 0.89,
+        "timeToFirstAnswerToken": 9.1,
+        "timePerIntelligenceTask": 247.44,
         "costPerTask": 0.5088,
         "costPerIntelligenceTask": 0.5088,
         "intelligenceIndexCost": {
@@ -5085,17 +5265,17 @@
           "Tau Banking": 0.0887,
           "AutomationBench": 0.0084,
           "Enterprise Ops Gym": 0.1835,
-          "GDPval": 645.52,
+          "GDPval": 648.29,
           "GDP PDF": 0.03,
           "Omniscience": -15.7,
           "Long Context Reasoning": 0.6033
         },
         "omniscience": -15.7,
         "contextWindow": 1000000,
-        "outputSpeed": 300.4,
-        "timeToFirstToken": 0.77,
-        "timeToFirstAnswerToken": 7.48,
-        "timePerIntelligenceTask": 216.46,
+        "outputSpeed": 277.1,
+        "timeToFirstToken": 0.8,
+        "timeToFirstAnswerToken": 7.89,
+        "timePerIntelligenceTask": 234.65,
         "costPerTask": 0.2377,
         "costPerIntelligenceTask": 0.2377,
         "intelligenceIndexCost": {
@@ -5359,89 +5539,6 @@
       "aaStatus": "missing"
     },
     {
-      "id": "glm-5.4",
-      "name": "GLM-5.4",
-      "canonicalId": "zhipuai/glm-5.4",
-      "vendor": "Z.ai",
-      "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
-      "family": "glm",
-      "openWeights": false,
-      "releaseDate": "2026-12-03",
-      "lastUpdated": "2026-12-03",
-      "knowledge": null,
-      "access": {
-        "go": true,
-        "free": false,
-        "limitedRegions": false
-      },
-      "pricing": {
-        "input": 1.4,
-        "output": 4.4,
-        "cacheRead": 0.26,
-        "blended": 2.15
-      },
-      "context": 1000000,
-      "maxOutput": 131072,
-      "modalities": {
-        "input": [
-          "text",
-          "image/jpeg",
-          "image/png",
-          "application/pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true,
-          "effort": [
-            "low",
-            "high",
-            "max"
-          ]
-        },
-        "cache": {
-          "implicit": true
-        },
-        "structured_output": true,
-        "temperature": true,
-        "top_p": true,
-        "top_k": true,
-        "system_updates": true,
-        "effort_updates": false
-      },
-      "go": {
-        "monthly": {
-          "go": 15,
-          "goPlus": 60,
-          "goTeams": 20
-        },
-        "requests5h": {
-          "go": 198,
-          "goPlus": 792,
-          "goUnlimited": false,
-          "goPlusUnlimited": false
-        },
-        "featured": true
-      },
-      "privacy": {
-        "training": false,
-        "zdr": true,
-        "retentionDays": 0,
-        "limitedRegions": false,
-        "source": "OpenCode Go model API",
-        "note": "OpenCode lists this model as zero-retention and not training on requests."
-      },
-      "aaSlug": null,
-      "aa": null,
-      "aaStatus": "missing"
-    },
-    {
       "id": "hy3",
       "name": "Hy3",
       "canonicalId": "tencent/hy3",
@@ -5546,15 +5643,15 @@
           "CritPt": 0.0486,
           "Tau Banking": 0.2289,
           "AutomationBench": 0.1841,
-          "GDPval": 1068.78,
+          "GDPval": 1071.6,
           "GDP PDF": 0.112,
           "Long Context Reasoning": 0.79
         },
         "omniscience": null,
         "contextWindow": 256000,
-        "outputSpeed": 61.2,
-        "timeToFirstToken": 4.6,
-        "timeToFirstAnswerToken": 34.58,
+        "outputSpeed": 60.4,
+        "timeToFirstToken": 4.4,
+        "timeToFirstAnswerToken": 31.23,
         "timePerIntelligenceTask": null,
         "costPerTask": null,
         "costPerIntelligenceTask": null,
@@ -5947,6 +6044,97 @@
       "aaStatus": "missing"
     },
     {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "canonicalId": "minimax/MiniMax-M4",
+      "vendor": "MiniMax",
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "family": "minimax-m",
+      "openWeights": false,
+      "releaseDate": "2026-12-03",
+      "lastUpdated": "2026-12-03",
+      "knowledge": null,
+      "access": {
+        "go": true,
+        "free": false,
+        "limitedRegions": false
+      },
+      "pricing": {
+        "input": 0.8,
+        "output": 3.1,
+        "cacheRead": 0.05,
+        "blended": 1.375
+      },
+      "context": 1000000,
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "text",
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "default": {
+            "type": "effort",
+            "value": "max"
+          },
+          "effort": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "cache": {
+          "implicit": {
+            "min_tokens": 512
+          }
+        },
+        "temperature": false,
+        "top_p": false,
+        "top_k": false,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "go": {
+        "monthly": {
+          "go": 15,
+          "goPlus": 60,
+          "goTeams": 20
+        },
+        "requests5h": {
+          "go": 790,
+          "goPlus": 3160,
+          "goUnlimited": false,
+          "goPlusUnlimited": false
+        },
+        "featured": true
+      },
+      "privacy": {
+        "training": false,
+        "zdr": true,
+        "retentionDays": 0,
+        "limitedRegions": false,
+        "source": "OpenCode Go model API",
+        "note": "OpenCode lists this model as zero-retention and not training on requests."
+      },
+      "aaSlug": null,
+      "aa": null,
+      "aaStatus": "missing"
+    },
+    {
       "id": "muse-spark-1.2-contributor",
       "name": "Muse Spark 1.2 Contributor",
       "canonicalId": "meta/muse-spark-1.2",
@@ -6062,15 +6250,15 @@
           "Tau Banking": 0.3485,
           "AutomationBench": 0.4061,
           "Enterprise Ops Gym": 0.4727,
-          "GDPval": 1477.65,
+          "GDPval": 1480.74,
           "GDP PDF": 0.174,
           "Long Context Reasoning": 0.79
         },
         "omniscience": null,
         "contextWindow": 1048576,
-        "outputSpeed": 193.3,
-        "timeToFirstToken": 6.07,
-        "timeToFirstAnswerToken": 6.07,
+        "outputSpeed": 188.1,
+        "timeToFirstToken": 5.55,
+        "timeToFirstAnswerToken": 5.55,
         "timePerIntelligenceTask": null,
         "costPerTask": null,
         "costPerIntelligenceTask": null,
@@ -6230,16 +6418,16 @@
           "MMMU-Pro": 0.8046,
           "AutomationBench": 0.1739,
           "Enterprise Ops Gym": 0.4056,
-          "GDPval": 774.45,
+          "GDPval": 777.47,
           "GDP PDF": 0.122,
           "Long Context Reasoning": 0.73,
           "Apex Agents": 0.2242
         },
         "omniscience": null,
         "contextWindow": 1000000,
-        "outputSpeed": 55.4,
-        "timeToFirstToken": 2.67,
-        "timeToFirstAnswerToken": 49.01,
+        "outputSpeed": 55.5,
+        "timeToFirstToken": 2.65,
+        "timeToFirstAnswerToken": 45.79,
         "timePerIntelligenceTask": null,
         "costPerTask": null,
         "costPerIntelligenceTask": null,

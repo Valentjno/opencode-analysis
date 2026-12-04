@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T14:27:16.997Z",
+  "updatedAt": "2026-12-04T12:53:44.504Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-04T12:53:44.504Z",
+      "type": "rated",
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "message": "GLM-5.4 was rated by Artificial Analysis: 41.68."
+    },
+    {
+      "at": "2026-12-04T12:53:44.504Z",
+      "type": "added",
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "message": "MiniMax M4 was added to Go."
+    },
     {
       "at": "2026-12-03T14:27:16.997Z",
       "type": "added",
