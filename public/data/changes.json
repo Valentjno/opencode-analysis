@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:53:44.504Z",
+  "updatedAt": "2026-12-05T05:56:29.689Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-05T05:56:29.689Z",
+      "type": "rated",
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "message": "MiniMax M4 was rated by Artificial Analysis: 46.7."
+    },
+    {
+      "at": "2026-12-05T05:56:29.689Z",
+      "type": "added",
+      "id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "message": "SubQ Savant 1.4 Free was added to the free tier."
+    },
+    {
+      "at": "2026-12-05T05:56:29.689Z",
+      "type": "added",
+      "id": "tinsel-alpha-free",
+      "name": "Tinsel Alpha Free",
+      "message": "Tinsel Alpha Free was added to the free tier."
+    },
     {
       "at": "2026-12-04T12:53:44.504Z",
       "type": "rated",
