@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T19:51:37.840Z",
+  "updatedAt": "2026-12-06T05:45:16.146Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-06T05:45:16.146Z",
+      "type": "privacy",
+      "id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "message": "SubQ Savant 1.4 Free privacy terms changed.",
+      "field": "privacy",
+      "from": {
+        "training": null,
+        "zdr": null
+      },
+      "to": {
+        "training": false,
+        "zdr": false
+      }
+    },
     {
       "at": "2026-12-05T05:56:29.689Z",
       "type": "rated",
