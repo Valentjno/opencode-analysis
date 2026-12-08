@@ -1,8 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T06:06:38.444Z",
+  "updatedAt": "2026-12-08T01:14:23.979Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-08T01:14:23.979Z",
+      "type": "allowance",
+      "id": "step-5",
+      "name": "Step 5",
+      "message": "Step 5 Go monthly allowance changed from $15 to $60.",
+      "field": "monthly.go",
+      "from": 15,
+      "to": 60
+    },
+    {
+      "at": "2026-12-08T01:14:23.979Z",
+      "type": "requests",
+      "id": "step-5",
+      "name": "Step 5",
+      "message": "Step 5 Go rate allowance changed from 426 to 1700 requests / 5h.",
+      "field": "requests5h.go",
+      "from": 426,
+      "to": 1700
+    },
+    {
+      "at": "2026-12-08T01:14:23.979Z",
+      "type": "removed",
+      "id": "hy3",
+      "name": "Hy3",
+      "message": "Hy3 was removed."
+    },
     {
       "at": "2026-12-07T06:06:38.444Z",
       "type": "removed",
