@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:14:23.979Z",
+  "updatedAt": "2026-12-08T23:04:25.490Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-08T23:04:25.490Z",
+      "type": "added",
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "message": "Muse Ember 1.1 Free was added to the free tier."
+    },
+    {
+      "at": "2026-12-08T23:04:25.490Z",
+      "type": "removed",
+      "id": "tinsel-alpha-free",
+      "name": "Tinsel Alpha Free",
+      "message": "Tinsel Alpha Free was removed."
+    },
     {
       "at": "2026-12-08T01:14:23.979Z",
       "type": "allowance",
