@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T23:04:25.490Z",
+  "updatedAt": "2026-12-09T09:34:16.153Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-09T09:34:16.153Z",
+      "type": "privacy",
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "message": "Muse Ember 1.1 Free privacy terms changed.",
+      "field": "privacy",
+      "from": {
+        "training": null,
+        "zdr": null
+      },
+      "to": {
+        "training": false,
+        "zdr": false
+      }
+    },
     {
       "at": "2026-12-08T23:04:25.490Z",
       "type": "added",
