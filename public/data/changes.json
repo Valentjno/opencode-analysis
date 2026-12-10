@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T09:34:16.153Z",
+  "updatedAt": "2026-12-10T02:22:54.237Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-10T02:22:54.237Z",
+      "type": "added",
+      "id": "flint-v1.1-free",
+      "name": "Flint 1.1 Free",
+      "message": "Flint 1.1 Free was added to the free tier."
+    },
+    {
+      "at": "2026-12-10T02:22:54.237Z",
+      "type": "removed",
+      "id": "flint-40b-free",
+      "name": "Flint 40B Free",
+      "message": "Flint 40B Free was removed."
+    },
     {
       "at": "2026-12-09T09:34:16.153Z",
       "type": "privacy",
