@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:04:30.373Z",
+  "generatedAt": "2026-12-13T03:55:09.527Z",
   "plans": {
     "go": {
       "name": "Go",
@@ -15,34 +15,34 @@
     "opencodeGo": {
       "url": "https://opencode.ai/inference/go/v1/models",
       "ok": true,
-      "count": 32
+      "count": 31
     },
     "opencodeAll": {
       "url": "https://opencode.ai/inference/v1/models",
       "ok": true,
-      "count": 85
+      "count": 84
     },
     "goPage": {
       "url": "https://opencode.ai/console/go",
       "ok": true,
-      "rows": 31
+      "rows": 30
     },
     "artificialAnalysis": {
       "url": "https://artificialanalysis.ai/",
       "ok": true,
-      "sitemapSlugs": 564,
-      "matched": 31,
-      "rated": 28
+      "sitemapSlugs": 565,
+      "matched": 30,
+      "rated": 27
     }
   },
   "stats": {
-    "total": 41,
-    "go": 32,
-    "free": 13,
+    "total": 39,
+    "go": 31,
+    "free": 12,
     "both": 4,
-    "rated": 28,
-    "unrated": 13,
-    "private": 24,
+    "rated": 27,
+    "unrated": 12,
+    "private": 23,
     "trains": 8,
     "limitedRegions": 5
   },
@@ -269,10 +269,10 @@
         },
         "omniscience": 46.1,
         "contextWindow": 1000000,
-        "outputSpeed": 58.9,
-        "timeToFirstToken": 40.17,
-        "timeToFirstAnswerToken": 40.17,
-        "timePerIntelligenceTask": 1975.48,
+        "outputSpeed": 59.6,
+        "timeToFirstToken": 40.08,
+        "timeToFirstAnswerToken": 40.08,
+        "timePerIntelligenceTask": 1951.43,
         "costPerTask": 7.0616,
         "costPerIntelligenceTask": 7.0616,
         "intelligenceIndexCost": {
@@ -494,10 +494,10 @@
         },
         "omniscience": 16.4,
         "contextWindow": 1000000,
-        "outputSpeed": 77.9,
+        "outputSpeed": 76.7,
         "timeToFirstToken": 1.72,
-        "timeToFirstAnswerToken": 111.47,
-        "timePerIntelligenceTask": 1908.1,
+        "timeToFirstAnswerToken": 111.31,
+        "timePerIntelligenceTask": 1937.51,
         "costPerTask": 1.7373,
         "costPerIntelligenceTask": 1.7373,
         "intelligenceIndexCost": {
@@ -698,10 +698,10 @@
         },
         "omniscience": 29.87,
         "contextWindow": 1000000,
-        "outputSpeed": 30.2,
+        "outputSpeed": 30,
         "timeToFirstToken": 4.21,
-        "timeToFirstAnswerToken": 163.43,
-        "timePerIntelligenceTask": 2392.56,
+        "timeToFirstAnswerToken": 164.33,
+        "timePerIntelligenceTask": 2406.89,
         "costPerTask": 3.6812,
         "costPerIntelligenceTask": 3.6812,
         "intelligenceIndexCost": {
@@ -908,10 +908,10 @@
         },
         "omniscience": 27.7,
         "contextWindow": 983616,
-        "outputSpeed": 92.1,
-        "timeToFirstToken": 3.8,
-        "timeToFirstAnswerToken": 69.78,
-        "timePerIntelligenceTask": 1139.09,
+        "outputSpeed": 92,
+        "timeToFirstToken": 3.73,
+        "timeToFirstAnswerToken": 69.82,
+        "timePerIntelligenceTask": 1141.21,
         "costPerTask": 3.2681,
         "costPerIntelligenceTask": 3.2681,
         "intelligenceIndexCost": {
@@ -1107,10 +1107,10 @@
         },
         "omniscience": 17.2,
         "contextWindow": 1000000,
-        "outputSpeed": 94.4,
-        "timeToFirstToken": 2.93,
-        "timeToFirstAnswerToken": 41.66,
-        "timePerIntelligenceTask": 840.62,
+        "outputSpeed": 94,
+        "timeToFirstToken": 2.87,
+        "timeToFirstAnswerToken": 39.65,
+        "timePerIntelligenceTask": 844.2,
         "costPerTask": 5.0825,
         "costPerIntelligenceTask": 5.0825,
         "intelligenceIndexCost": {
@@ -1290,10 +1290,10 @@
         },
         "omniscience": 6.83,
         "contextWindow": 1048576,
-        "outputSpeed": 260.5,
-        "timeToFirstToken": 13.16,
-        "timeToFirstAnswerToken": 13.16,
-        "timePerIntelligenceTask": 368.19,
+        "outputSpeed": 256.5,
+        "timeToFirstToken": 13.2,
+        "timeToFirstAnswerToken": 13.2,
+        "timePerIntelligenceTask": 374,
         "costPerTask": 0.0773,
         "costPerIntelligenceTask": 0.0773,
         "intelligenceIndexCost": {
@@ -1474,10 +1474,10 @@
         },
         "omniscience": 32.13,
         "contextWindow": 1000000,
-        "outputSpeed": 128.2,
+        "outputSpeed": 128.5,
         "timeToFirstToken": 1.71,
-        "timeToFirstAnswerToken": 27.75,
-        "timePerIntelligenceTask": 414.98,
+        "timeToFirstAnswerToken": 27.18,
+        "timePerIntelligenceTask": 413.94,
         "costPerTask": 1.4779,
         "costPerIntelligenceTask": 1.4779,
         "intelligenceIndexCost": {
@@ -1679,10 +1679,10 @@
         },
         "omniscience": 22.4,
         "contextWindow": 1000000,
-        "outputSpeed": 118.7,
-        "timeToFirstToken": 23.69,
-        "timeToFirstAnswerToken": 23.69,
-        "timePerIntelligenceTask": 767.74,
+        "outputSpeed": 119.1,
+        "timeToFirstToken": 21.85,
+        "timeToFirstAnswerToken": 21.85,
+        "timePerIntelligenceTask": 764.89,
         "costPerTask": 2.3858,
         "costPerIntelligenceTask": 2.3858,
         "intelligenceIndexCost": {
@@ -1909,9 +1909,9 @@
         "omniscience": 12.3,
         "contextWindow": 1000000,
         "outputSpeed": 257.1,
-        "timeToFirstToken": 168.51,
-        "timeToFirstAnswerToken": 168.51,
-        "timePerIntelligenceTask": 878.91,
+        "timeToFirstToken": 167.85,
+        "timeToFirstAnswerToken": 167.85,
+        "timePerIntelligenceTask": 878.95,
         "costPerTask": 1.8652,
         "costPerIntelligenceTask": 1.8652,
         "intelligenceIndexCost": {
@@ -2116,10 +2116,10 @@
         },
         "omniscience": 31.23,
         "contextWindow": 500000,
-        "outputSpeed": 99.8,
-        "timeToFirstToken": 44.18,
-        "timeToFirstAnswerToken": 44.18,
-        "timePerIntelligenceTask": 1047.75,
+        "outputSpeed": 100.2,
+        "timeToFirstToken": 42.46,
+        "timeToFirstAnswerToken": 42.46,
+        "timePerIntelligenceTask": 1043.42,
         "costPerTask": 12.4254,
         "costPerIntelligenceTask": 12.4254,
         "intelligenceIndexCost": {
@@ -2293,10 +2293,10 @@
         },
         "omniscience": 5.4,
         "contextWindow": 1048576,
-        "outputSpeed": 96,
-        "timeToFirstToken": 2.45,
-        "timeToFirstAnswerToken": 65.78,
-        "timePerIntelligenceTask": 813.4,
+        "outputSpeed": 95.7,
+        "timeToFirstToken": 2.46,
+        "timeToFirstAnswerToken": 64.95,
+        "timePerIntelligenceTask": 815.32,
         "costPerTask": 1.0311,
         "costPerIntelligenceTask": 1.0311,
         "intelligenceIndexCost": {
@@ -2505,10 +2505,10 @@
         },
         "omniscience": 10.47,
         "contextWindow": 983616,
-        "outputSpeed": 65.3,
-        "timeToFirstToken": 3.33,
-        "timeToFirstAnswerToken": 124.33,
-        "timePerIntelligenceTask": 2614.92,
+        "outputSpeed": 65.7,
+        "timeToFirstToken": 3.34,
+        "timeToFirstAnswerToken": 117.45,
+        "timePerIntelligenceTask": 2599.62,
         "costPerTask": 10.0285,
         "costPerIntelligenceTask": 10.0285,
         "intelligenceIndexCost": {
@@ -2710,225 +2710,10 @@
         },
         "omniscience": 0.9,
         "contextWindow": 1000000,
-        "outputSpeed": 209.2,
-        "timeToFirstToken": 1.13,
-        "timeToFirstAnswerToken": 32.15,
-        "timePerIntelligenceTask": 664.1,
-        "costPerTask": 0.6021,
-        "costPerIntelligenceTask": 0.6021,
-        "intelligenceIndexCost": {
-          "total": 520.6317440908241,
-          "input": 311.404594490824,
-          "nonCacheInput": 2.5188315,
-          "cacheRead": 114.76751892875868,
-          "cacheWrite": 194.11824406206537,
-          "output": 209.2271496,
-          "reasoning": 161.36075160000001,
-          "answer": 47.86639799999999
-        },
-        "intelligenceIndexOutputTokensPerTask": {
-          "reasoning": 90615.04503806597,
-          "answer": 48346.660848396656,
-          "output": 138961.70588646265
-        },
-        "canonicalTokens": {
-          "input": 19783376740,
-          "output": 174355958,
-          "answer": 39888665,
-          "reasoning": 134467293
-        },
-        "openness": {
-          "opennessIndex": 44.44444444444444,
-          "modelAvailability": 6,
-          "transparencyMethodology": 2,
-          "transparencyPostTrainingData": 0,
-          "transparencyPreTrainingData": 0
-        },
-        "opennessIndex": 44.44,
-        "parameters": 552,
-        "activeParameters": 16,
-        "licenseName": "MIT",
-        "licenseUrl": "https://opensource.org/license/mit",
-        "weightsSourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "openSourceCategorization": "permissive",
-        "performanceDataSource": {
-          "type": "firstParty",
-          "providerName": "DeepSeek"
-        },
-        "priceDataSource": {
-          "type": "firstParty",
-          "providerName": "DeepSeek"
-        },
-        "priceBlended": {
-          "blended0To3To1": 0.5249999999999999,
-          "blended7To2To1": 0.1842,
-          "blended0To1To1": 0.75,
-          "blended100To1To1": 0.020588235294117643,
-          "blended0To100To1": 0.3089108910891089
-        },
-        "cacheHitPrice": 0.006,
-        "cacheHitDiscountPercent": 0.98,
-        "aaPrice": {
-          "input": 0.3,
-          "output": 1.2
-        },
-        "isOpenWeights": true
-      },
-      "aaStatus": "rated"
-    },
-    {
-      "id": "deepseek-v4.1-flash-fast",
-      "name": "DeepSeek V4.1 Flash Fast",
-      "canonicalId": "deepseek/deepseek-v4.1-flash-1017",
-      "vendor": "DeepSeek",
-      "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-      "family": "deepseek-flash",
-      "openWeights": true,
-      "releaseDate": "2026-12-12",
-      "lastUpdated": "2026-12-12",
-      "knowledge": "2025-05",
-      "access": {
-        "go": true,
-        "free": false,
-        "limitedRegions": false
-      },
-      "pricing": {
-        "input": 0.3,
-        "output": 1.2,
-        "cacheRead": 0.006,
-        "blended": 0.525
-      },
-      "context": 1000000,
-      "maxOutput": 384000,
-      "modalities": {
-        "input": [
-          "text",
-          "image/jpeg",
-          "image/png",
-          "image/gif",
-          "image/webp"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true,
-          "toggle": true,
-          "effort": [
-            "low",
-            "high",
-            "max"
-          ]
-        },
-        "cache": {
-          "implicit": true
-        },
-        "structured_output": true,
-        "temperature": true,
-        "top_p": true,
-        "top_k": true,
-        "system_updates": true,
-        "effort_updates": false
-      },
-      "go": {
-        "monthly": {
-          "go": 20,
-          "goPlus": 80,
-          "goTeams": 25
-        },
-        "requests5h": {
-          "go": 4330,
-          "goPlus": 17300,
-          "goUnlimited": false,
-          "goPlusUnlimited": false
-        },
-        "featured": false
-      },
-      "privacy": {
-        "training": false,
-        "zdr": true,
-        "retentionDays": 0,
-        "limitedRegions": false,
-        "source": "OpenCode Go model API",
-        "note": "OpenCode lists this model as zero-retention and not training on requests."
-      },
-      "aaSlug": "deepseek-v4-1-flash-1017",
-      "aa": {
-        "slug": "deepseek-v4-1-flash-1017",
-        "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
-        "variant": "DeepSeek V4.1 Flash 1017 (Max)",
-        "suffix": "Max",
-        "effort": "max",
-        "releaseDate": "2026-10-17",
-        "deprecated": false,
-        "deprecatedTo": null,
-        "variants": [
-          {
-            "slug": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Max)",
-            "suffix": "Max",
-            "effort": "max",
-            "intelligenceIndex": 32.4,
-            "deprecated": false,
-            "chartDefaultSelected": true
-          },
-          {
-            "slug": "deepseek-v4-1-flash-1017-high",
-            "name": "DeepSeek V4.1 Flash 1017 (High)",
-            "suffix": "High",
-            "effort": "high",
-            "intelligenceIndex": 28.74,
-            "deprecated": false,
-            "chartDefaultSelected": false
-          },
-          {
-            "slug": "deepseek-v4-1-flash-1017-non-reasoning",
-            "name": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
-            "suffix": "Non-reasoning",
-            "effort": null,
-            "intelligenceIndex": 18.51,
-            "deprecated": false,
-            "chartDefaultSelected": false
-          }
-        ],
-        "intelligenceIndex": 32.4,
-        "capabilities": {
-          "Finance & Accounting": 42.16,
-          "Strategy & Ops": 49.22,
-          "Legal": 37.73,
-          "Healthcare & Medical": 41.32,
-          "Engineering": 37.47,
-          "Economics": 38.49
-        },
-        "evals": {
-          "Humanity's Last Exam": 0.4333,
-          "HLE Diamond": 0.253,
-          "SciCode": 0.559,
-          "Terminal-Bench 4.0": 0.3384,
-          "Terminal-Bench Science": 0.1286,
-          "FrontierCode": 0.4366,
-          "FrontierCode 2.0": 0.2824,
-          "CritPt": 0.24,
-          "CritPt Agentic Hard": 0.25,
-          "MMMU-Pro": 0.8064,
-          "AutomationBench": 0.6664,
-          "GDPval": 1745.77,
-          "GDP PDF": 0.172,
-          "Omniscience": 0.9,
-          "Long Context Reasoning": 0.8267,
-          "MKA": 0.3854
-        },
-        "omniscience": 0.9,
-        "contextWindow": 1000000,
-        "outputSpeed": 209.2,
-        "timeToFirstToken": 1.13,
-        "timeToFirstAnswerToken": 32.15,
-        "timePerIntelligenceTask": 664.1,
+        "outputSpeed": 212.5,
+        "timeToFirstToken": 1.12,
+        "timeToFirstAnswerToken": 31.76,
+        "timePerIntelligenceTask": 653.99,
         "costPerTask": 0.6021,
         "costPerIntelligenceTask": 0.6021,
         "intelligenceIndexCost": {
@@ -3124,10 +2909,10 @@
         },
         "omniscience": 0.9,
         "contextWindow": 1000000,
-        "outputSpeed": 209.2,
-        "timeToFirstToken": 1.13,
-        "timeToFirstAnswerToken": 32.15,
-        "timePerIntelligenceTask": 664.1,
+        "outputSpeed": 212.5,
+        "timeToFirstToken": 1.12,
+        "timeToFirstAnswerToken": 31.76,
+        "timePerIntelligenceTask": 653.99,
         "costPerTask": 0.6021,
         "costPerIntelligenceTask": 0.6021,
         "intelligenceIndexCost": {
@@ -3328,10 +3113,10 @@
         },
         "omniscience": 6.03,
         "contextWindow": 1000000,
-        "outputSpeed": 85.9,
-        "timeToFirstToken": 2.36,
-        "timeToFirstAnswerToken": 54.66,
-        "timePerIntelligenceTask": 1384.68,
+        "outputSpeed": 86.1,
+        "timeToFirstToken": 2.26,
+        "timeToFirstAnswerToken": 49.8,
+        "timePerIntelligenceTask": 1382.41,
         "costPerTask": 5.0093,
         "costPerIntelligenceTask": 5.0093,
         "intelligenceIndexCost": {
@@ -3525,10 +3310,10 @@
         },
         "omniscience": -4.47,
         "contextWindow": 1000000,
-        "outputSpeed": 44.7,
-        "timeToFirstToken": 5.47,
-        "timeToFirstAnswerToken": 29.89,
-        "timePerIntelligenceTask": 2711.05,
+        "outputSpeed": 44.8,
+        "timeToFirstToken": 5.4,
+        "timeToFirstAnswerToken": 28.67,
+        "timePerIntelligenceTask": 2699.72,
         "costPerTask": 0.2572,
         "costPerIntelligenceTask": 0.2572,
         "intelligenceIndexCost": {
@@ -3723,10 +3508,10 @@
         },
         "omniscience": -6.4,
         "contextWindow": 1000000,
-        "outputSpeed": 122.1,
-        "timeToFirstToken": 1.71,
-        "timeToFirstAnswerToken": 49.9,
-        "timePerIntelligenceTask": 1133.24,
+        "outputSpeed": 124.7,
+        "timeToFirstToken": 1.69,
+        "timeToFirstAnswerToken": 48.22,
+        "timePerIntelligenceTask": 1110.07,
         "costPerTask": 0.492,
         "costPerIntelligenceTask": 0.492,
         "intelligenceIndexCost": {
@@ -3968,10 +3753,10 @@
         },
         "omniscience": -8.27,
         "contextWindow": 1000000,
-        "outputSpeed": 147.7,
-        "timeToFirstToken": 44.99,
-        "timeToFirstAnswerToken": 44.99,
-        "timePerIntelligenceTask": 509.72,
+        "outputSpeed": 148.7,
+        "timeToFirstToken": 44.41,
+        "timeToFirstAnswerToken": 44.41,
+        "timePerIntelligenceTask": 506.26,
         "costPerTask": 0.2038,
         "costPerIntelligenceTask": 0.2038,
         "intelligenceIndexCost": {
@@ -4161,10 +3946,10 @@
         },
         "omniscience": 0.67,
         "contextWindow": 1000000,
-        "outputSpeed": 58.8,
-        "timeToFirstToken": 2.6,
-        "timeToFirstAnswerToken": 92,
-        "timePerIntelligenceTask": 2280.52,
+        "outputSpeed": 59.1,
+        "timeToFirstToken": 2.54,
+        "timeToFirstAnswerToken": 90.15,
+        "timePerIntelligenceTask": 2270.4,
         "costPerTask": 0.5833,
         "costPerIntelligenceTask": 0.5833,
         "intelligenceIndexCost": {
@@ -4357,10 +4142,10 @@
         },
         "omniscience": -10.83,
         "contextWindow": 1000000,
-        "outputSpeed": 35.9,
-        "timeToFirstToken": 3.51,
-        "timeToFirstAnswerToken": 38.3,
-        "timePerIntelligenceTask": 3675.71,
+        "outputSpeed": 36.1,
+        "timeToFirstToken": 3.43,
+        "timeToFirstAnswerToken": 36.46,
+        "timePerIntelligenceTask": 3653,
         "costPerTask": 0.1285,
         "costPerIntelligenceTask": 0.1285,
         "intelligenceIndexCost": {
@@ -4540,10 +4325,10 @@
         },
         "omniscience": -10.83,
         "contextWindow": 1000000,
-        "outputSpeed": 35.9,
-        "timeToFirstToken": 3.51,
-        "timeToFirstAnswerToken": 38.3,
-        "timePerIntelligenceTask": 3675.71,
+        "outputSpeed": 36.1,
+        "timeToFirstToken": 3.43,
+        "timeToFirstAnswerToken": 36.46,
+        "timePerIntelligenceTask": 3653,
         "costPerTask": 0.1285,
         "costPerIntelligenceTask": 0.1285,
         "intelligenceIndexCost": {
@@ -4786,10 +4571,10 @@
         },
         "omniscience": -17.07,
         "contextWindow": 1000000,
-        "outputSpeed": 101.4,
-        "timeToFirstToken": 58.81,
-        "timeToFirstAnswerToken": 58.81,
-        "timePerIntelligenceTask": 582.04,
+        "outputSpeed": 101.7,
+        "timeToFirstToken": 58.17,
+        "timeToFirstAnswerToken": 58.17,
+        "timePerIntelligenceTask": 579.98,
         "costPerTask": 0.344,
         "costPerIntelligenceTask": 0.344,
         "intelligenceIndexCost": {
@@ -4987,10 +4772,10 @@
         },
         "omniscience": -6.37,
         "contextWindow": 1000000,
-        "outputSpeed": 90.6,
-        "timeToFirstToken": 2.39,
-        "timeToFirstAnswerToken": 57.07,
-        "timePerIntelligenceTask": 1090.31,
+        "outputSpeed": 91.6,
+        "timeToFirstToken": 2.38,
+        "timeToFirstAnswerToken": 55.04,
+        "timePerIntelligenceTask": 1077.64,
         "costPerTask": 1.7691,
         "costPerIntelligenceTask": 1.7691,
         "intelligenceIndexCost": {
@@ -5185,10 +4970,10 @@
         },
         "omniscience": -5.5,
         "contextWindow": 1000000,
-        "outputSpeed": 98.5,
-        "timeToFirstToken": 2.42,
-        "timeToFirstAnswerToken": 90.61,
-        "timePerIntelligenceTask": 933.86,
+        "outputSpeed": 100.4,
+        "timeToFirstToken": 2.05,
+        "timeToFirstAnswerToken": 87.09,
+        "timePerIntelligenceTask": 915.55,
         "costPerTask": 1.291,
         "costPerIntelligenceTask": 1.291,
         "intelligenceIndexCost": {
@@ -5399,10 +5184,10 @@
         },
         "omniscience": -1.7,
         "contextWindow": 1048576,
-        "outputSpeed": 47.1,
-        "timeToFirstToken": 3.66,
-        "timeToFirstAnswerToken": 7.85,
-        "timePerIntelligenceTask": 842.01,
+        "outputSpeed": 45.8,
+        "timeToFirstToken": 3.8,
+        "timeToFirstAnswerToken": 8.07,
+        "timePerIntelligenceTask": 866.9,
         "costPerTask": 2.3688,
         "costPerIntelligenceTask": 2.3688,
         "intelligenceIndexCost": {
@@ -5577,10 +5362,10 @@
         },
         "omniscience": -2.87,
         "contextWindow": 1000000,
-        "outputSpeed": 340.6,
+        "outputSpeed": 339.2,
         "timeToFirstToken": 0.85,
-        "timeToFirstAnswerToken": 9.31,
-        "timePerIntelligenceTask": 239.07,
+        "timeToFirstAnswerToken": 9.26,
+        "timePerIntelligenceTask": 240.1,
         "costPerTask": 0.5088,
         "costPerIntelligenceTask": 0.5088,
         "intelligenceIndexCost": {
@@ -5747,10 +5532,10 @@
         },
         "omniscience": -15.7,
         "contextWindow": 1000000,
-        "outputSpeed": 304.7,
-        "timeToFirstToken": 0.96,
-        "timeToFirstAnswerToken": 10.89,
-        "timePerIntelligenceTask": 213.43,
+        "outputSpeed": 305.7,
+        "timeToFirstToken": 0.95,
+        "timeToFirstAnswerToken": 10.72,
+        "timePerIntelligenceTask": 212.7,
         "costPerTask": 0.2377,
         "costPerIntelligenceTask": 0.2377,
         "intelligenceIndexCost": {
@@ -6475,9 +6260,9 @@
         },
         "omniscience": null,
         "contextWindow": 1048576,
-        "outputSpeed": 235.4,
-        "timeToFirstToken": 7.29,
-        "timeToFirstAnswerToken": 7.29,
+        "outputSpeed": 236,
+        "timeToFirstToken": 7.03,
+        "timeToFirstAnswerToken": 7.03,
         "timePerIntelligenceTask": null,
         "costPerTask": null,
         "costPerIntelligenceTask": null,
@@ -6644,9 +6429,9 @@
         },
         "omniscience": null,
         "contextWindow": 1000000,
-        "outputSpeed": 56,
+        "outputSpeed": 55.9,
         "timeToFirstToken": 2.72,
-        "timeToFirstAnswerToken": 51.42,
+        "timeToFirstAnswerToken": 51.12,
         "timePerIntelligenceTask": null,
         "costPerTask": null,
         "costPerIntelligenceTask": null,
@@ -6772,70 +6557,6 @@
         "limitedRegions": false,
         "source": "OpenCode Go model API",
         "note": "OpenCode lists this model as zero-retention and not training on requests."
-      },
-      "aaSlug": null,
-      "aa": null,
-      "aaStatus": "missing"
-    },
-    {
-      "id": "seaglass-alpha-free",
-      "name": "Seaglass Alpha Free",
-      "canonicalId": null,
-      "vendor": "opencode",
-      "description": "Stealth reasoning model, free for a limited time",
-      "family": null,
-      "openWeights": false,
-      "releaseDate": "2026-11-26",
-      "lastUpdated": "2026-11-26",
-      "knowledge": null,
-      "access": {
-        "go": false,
-        "free": true,
-        "limitedRegions": false
-      },
-      "pricing": {
-        "input": 0,
-        "output": 0,
-        "cacheRead": 0,
-        "blended": 0
-      },
-      "context": 1048576,
-      "maxOutput": 131072,
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true,
-          "effort": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        },
-        "temperature": true,
-        "system_updates": false,
-        "effort_updates": false
-      },
-      "go": null,
-      "privacy": {
-        "training": null,
-        "zdr": null,
-        "retentionDays": null,
-        "limitedRegions": false,
-        "source": "Not documented",
-        "note": "Privacy terms for this free model are not documented yet. Check the OpenCode docs before sending sensitive data."
       },
       "aaSlug": null,
       "aa": null,

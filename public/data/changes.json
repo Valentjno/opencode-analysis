@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:04:30.373Z",
+  "updatedAt": "2026-12-13T03:55:09.527Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-13T03:55:09.527Z",
+      "type": "removed",
+      "id": "deepseek-v4.1-flash-fast",
+      "name": "DeepSeek V4.1 Flash Fast",
+      "message": "DeepSeek V4.1 Flash Fast was removed."
+    },
+    {
+      "at": "2026-12-13T03:55:09.527Z",
+      "type": "removed",
+      "id": "seaglass-alpha-free",
+      "name": "Seaglass Alpha Free",
+      "message": "Seaglass Alpha Free was removed."
+    },
     {
       "at": "2026-12-12T05:04:30.373Z",
       "type": "added",
