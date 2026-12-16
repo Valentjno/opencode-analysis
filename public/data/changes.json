@@ -1,8 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T05:33:23.890Z",
+  "updatedAt": "2026-12-16T20:45:40.277Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-16T20:45:40.277Z",
+      "type": "added",
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "message": "Muse Ember 1.1 was added to Go."
+    },
+    {
+      "at": "2026-12-16T20:45:40.277Z",
+      "type": "privacy",
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "message": "Muse Ember 1.1 Free privacy terms changed.",
+      "field": "privacy",
+      "from": {
+        "training": false,
+        "zdr": false
+      },
+      "to": {
+        "training": null,
+        "zdr": null
+      }
+    },
+    {
+      "at": "2026-12-16T20:45:40.277Z",
+      "type": "removed",
+      "id": "muse-spark-1.3-contributor",
+      "name": "Muse Spark 1.3 Contributor",
+      "message": "Muse Spark 1.3 Contributor was removed."
+    },
+    {
+      "at": "2026-12-16T20:45:40.277Z",
+      "type": "removed",
+      "id": "muse-spark-1.2-contributor",
+      "name": "Muse Spark 1.2 Contributor",
+      "message": "Muse Spark 1.2 Contributor was removed."
+    },
     {
       "at": "2026-12-16T05:33:23.890Z",
       "type": "added",
