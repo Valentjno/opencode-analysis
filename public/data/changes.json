@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T09:27:57.336Z",
+  "updatedAt": "2026-12-16T05:33:23.890Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-16T05:33:23.890Z",
+      "type": "added",
+      "id": "deepseek-v4.1-flash-fast",
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "message": "DeepSeek V4.1 Flash 1214 Fast was added to Go."
+    },
     {
       "at": "2026-12-15T09:27:57.336Z",
       "type": "privacy",
