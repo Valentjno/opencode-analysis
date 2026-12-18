@@ -1,8 +1,245 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:53:36.170Z",
+  "updatedAt": "2026-12-18T17:21:56.105Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "message": "Kimi K3.1 Pro Intelligence Index changed from 46.55 to 43.06.",
+      "field": "aa.intelligenceIndex",
+      "from": 46.55,
+      "to": 43.06
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "message": "MiniMax M4 Intelligence Index changed from 46.7 to 42.71.",
+      "field": "aa.intelligenceIndex",
+      "from": 46.7,
+      "to": 42.71
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "qwen4-max",
+      "name": "Qwen4 Max",
+      "message": "Qwen4 Max Intelligence Index changed from 42.79 to 39.24.",
+      "field": "aa.intelligenceIndex",
+      "from": 42.79,
+      "to": 39.24
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "message": "GLM-5.4 Intelligence Index changed from 41.68 to 37.17.",
+      "field": "aa.intelligenceIndex",
+      "from": 41.68,
+      "to": 37.17
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "message": "Muse Ember 1.1 Intelligence Index changed from 40.76 to 37.09.",
+      "field": "aa.intelligenceIndex",
+      "from": 40.76,
+      "to": 37.09
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "message": "Muse Ember 1.1 Free Intelligence Index changed from 40.76 to 37.09.",
+      "field": "aa.intelligenceIndex",
+      "from": 40.76,
+      "to": 37.09
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "step-5",
+      "name": "Step 5",
+      "message": "Step 5 Intelligence Index changed from 40.4 to 36.45.",
+      "field": "aa.intelligenceIndex",
+      "from": 40.4,
+      "to": 36.45
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "message": "Claude Haiku 5.5 Intelligence Index changed from 36.54 to 34.05.",
+      "field": "aa.intelligenceIndex",
+      "from": 36.54,
+      "to": 34.05
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "grok-4.7",
+      "name": "Grok 4.7",
+      "message": "Grok 4.7 Intelligence Index changed from 35.37 to 34.01.",
+      "field": "aa.intelligenceIndex",
+      "from": 35.37,
+      "to": 34.01
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "hy4",
+      "name": "Hy4",
+      "message": "Hy4 Intelligence Index changed from 34.57 to 32.22.",
+      "field": "aa.intelligenceIndex",
+      "from": 34.57,
+      "to": 32.22
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "message": "DeepSeek V4.1 Flash 1214 Intelligence Index changed from 32.4 to 31.23.",
+      "field": "aa.intelligenceIndex",
+      "from": 32.4,
+      "to": 31.23
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "deepseek-v4.1-flash-free",
+      "name": "DeepSeek V4.1 Flash 1214 Free",
+      "message": "DeepSeek V4.1 Flash 1214 Free Intelligence Index changed from 32.4 to 31.23.",
+      "field": "aa.intelligenceIndex",
+      "from": 32.4,
+      "to": 31.23
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "mimo-v2.6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "message": "MiMo-V2.6-Pro Intelligence Index changed from 29.94 to 27.43.",
+      "field": "aa.intelligenceIndex",
+      "from": 29.94,
+      "to": 27.43
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "glm-5.3-flash",
+      "name": "GLM-5.3-Flash",
+      "message": "GLM-5.3-Flash Intelligence Index changed from 27.74 to 25.9.",
+      "field": "aa.intelligenceIndex",
+      "from": 27.74,
+      "to": 25.9
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "message": "GPT-6 Luna Intelligence Index changed from 27.86 to 24.39.",
+      "field": "aa.intelligenceIndex",
+      "from": 27.86,
+      "to": 24.39
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "score",
+      "id": "nemotron-3.5-super-vl-free",
+      "name": "Nemotron 3.5 Super VL Free",
+      "message": "Nemotron 3.5 Super VL Free Intelligence Index changed from 13.62 to 12.51.",
+      "field": "aa.intelligenceIndex",
+      "from": 13.62,
+      "to": 12.51
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "message": "DeepSeek V4 Pro no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "message": "Gemini 4 Argon no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "glm-5.3",
+      "name": "GLM-5.3",
+      "message": "GLM-5.3 no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "gpt-5.6-luna",
+      "name": "GPT-5.6 Luna",
+      "message": "GPT-5.6 Luna no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "message": "Kimi K3 no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "mimo-v2.6-flash",
+      "name": "MiMo-V2.6-Flash",
+      "message": "MiMo-V2.6-Flash no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "mimo-v2.6-flash-free",
+      "name": "MiMo-V2.6-Flash Free",
+      "message": "MiMo-V2.6-Flash Free no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "message": "MiniMax M3.1 Flash no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "minimax-m3",
+      "name": "MiniMax-M3",
+      "message": "MiniMax-M3 no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "nemotron-3.5-lightning-free",
+      "name": "Nemotron 3.5 Lightning Free",
+      "message": "Nemotron 3.5 Lightning Free no longer has an Artificial Analysis score."
+    },
+    {
+      "at": "2026-12-18T17:21:56.105Z",
+      "type": "unrated",
+      "id": "qwen3.8-max",
+      "name": "Qwen3.8 Max",
+      "message": "Qwen3.8 Max no longer has an Artificial Analysis score."
+    },
     {
       "at": "2026-12-16T20:45:40.277Z",
       "type": "added",
