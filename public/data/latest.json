@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T03:48:45.027Z",
+  "generatedAt": "2026-12-19T16:29:53.466Z",
   "plans": {
     "go": {
       "name": "Go",
@@ -20,7 +20,7 @@
     "opencodeAll": {
       "url": "https://opencode.ai/inference/v1/models",
       "ok": true,
-      "count": 87
+      "count": 89
     },
     "goPage": {
       "url": "https://opencode.ai/console/go",
