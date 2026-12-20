@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:36:55.126Z",
+  "updatedAt": "2026-12-20T16:47:41.450Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-20T16:47:41.450Z",
+      "type": "added",
+      "id": "kimi-k3.1-pro-fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "message": "Kimi K3.1 Pro Fast was added to Go."
+    },
+    {
+      "at": "2026-12-20T16:47:41.450Z",
+      "type": "privacy",
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "message": "MiniMax M4 privacy terms changed.",
+      "field": "privacy",
+      "from": {
+        "training": false,
+        "zdr": false
+      },
+      "to": {
+        "training": false,
+        "zdr": true
+      }
+    },
+    {
+      "at": "2026-12-20T16:47:41.450Z",
+      "type": "added",
+      "id": "glm-5.3-fast",
+      "name": "GLM-5.3 Fast",
+      "message": "GLM-5.3 Fast was added to Go."
+    },
+    {
+      "at": "2026-12-20T16:47:41.450Z",
+      "type": "privacy",
+      "id": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "message": "MiniMax M3.1 Flash privacy terms changed.",
+      "field": "privacy",
+      "from": {
+        "training": false,
+        "zdr": false
+      },
+      "to": {
+        "training": false,
+        "zdr": true
+      }
+    },
+    {
+      "at": "2026-12-20T16:47:41.450Z",
+      "type": "privacy",
+      "id": "minimax-m3",
+      "name": "MiniMax-M3",
+      "message": "MiniMax-M3 privacy terms changed.",
+      "field": "privacy",
+      "from": {
+        "training": false,
+        "zdr": false
+      },
+      "to": {
+        "training": false,
+        "zdr": true
+      }
+    },
     {
       "at": "2026-12-18T17:21:56.105Z",
       "type": "score",
