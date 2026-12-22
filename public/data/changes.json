@@ -1,8 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T05:29:47.936Z",
+  "updatedAt": "2026-12-22T18:44:10.523Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-22T18:44:10.523Z",
+      "type": "requests",
+      "id": "kimi-k3.1-pro-fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "message": "Kimi K3.1 Pro Fast Go rate allowance changed from ∞ to 117 requests / 5h.",
+      "field": "requests5h.go",
+      "from": null,
+      "to": 117
+    },
+    {
+      "at": "2026-12-22T18:44:10.523Z",
+      "type": "added",
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "message": "Kimi K3.2 Flash was added to Go."
+    },
+    {
+      "at": "2026-12-22T18:44:10.523Z",
+      "type": "requests",
+      "id": "deepseek-v4.1-flash-fast",
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "message": "DeepSeek V4.1 Flash 1214 Fast Go rate allowance changed from ∞ to 4300 requests / 5h.",
+      "field": "requests5h.go",
+      "from": null,
+      "to": 4300
+    },
+    {
+      "at": "2026-12-22T18:44:10.523Z",
+      "type": "requests",
+      "id": "glm-5.3-fast",
+      "name": "GLM-5.3 Fast",
+      "message": "GLM-5.3 Fast Go rate allowance changed from ∞ to 105 requests / 5h.",
+      "field": "requests5h.go",
+      "from": null,
+      "to": 105
+    },
     {
       "at": "2026-12-21T20:47:00.408Z",
       "type": "allowance",
