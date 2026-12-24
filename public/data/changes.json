@@ -1,8 +1,159 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T18:38:55.163Z",
+  "updatedAt": "2026-12-24T04:50:10.722Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "message": "Kimi K3.2 Flash Intelligence Index changed from 42.86 to 43.65.",
+      "field": "aa.intelligenceIndex",
+      "from": 42.86,
+      "to": 43.65
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "message": "MiniMax M4 Intelligence Index changed from 42.71 to 43.39.",
+      "field": "aa.intelligenceIndex",
+      "from": 42.71,
+      "to": 43.39
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "message": "Kimi K3.1 Pro Intelligence Index changed from 43.06 to 43.16.",
+      "field": "aa.intelligenceIndex",
+      "from": 43.06,
+      "to": 43.16
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "kimi-k3.1-pro-fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "message": "Kimi K3.1 Pro Fast Intelligence Index changed from 43.06 to 43.16.",
+      "field": "aa.intelligenceIndex",
+      "from": 43.06,
+      "to": 43.16
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "qwen4-max",
+      "name": "Qwen4 Max",
+      "message": "Qwen4 Max Intelligence Index changed from 39.24 to 39.44.",
+      "field": "aa.intelligenceIndex",
+      "from": 39.24,
+      "to": 39.44
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "added",
+      "id": "subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "message": "SubQ Savant 1.5 was added to Go."
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "message": "Muse Ember 1.1 Intelligence Index changed from 37.09 to 37.37.",
+      "field": "aa.intelligenceIndex",
+      "from": 37.09,
+      "to": 37.37
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "message": "Muse Ember 1.1 Free Intelligence Index changed from 37.09 to 37.37.",
+      "field": "aa.intelligenceIndex",
+      "from": 37.09,
+      "to": 37.37
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "step-5",
+      "name": "Step 5",
+      "message": "Step 5 Intelligence Index changed from 36.45 to 36.55.",
+      "field": "aa.intelligenceIndex",
+      "from": 36.45,
+      "to": 36.55
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "grok-4.7",
+      "name": "Grok 4.7",
+      "message": "Grok 4.7 Intelligence Index changed from 34.01 to 34.39.",
+      "field": "aa.intelligenceIndex",
+      "from": 34.01,
+      "to": 34.39
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "message": "Claude Haiku 5.5 Intelligence Index changed from 34.05 to 34.15.",
+      "field": "aa.intelligenceIndex",
+      "from": 34.05,
+      "to": 34.15
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "message": "DeepSeek V4.1 Flash 1214 Intelligence Index changed from 31.23 to 31.37.",
+      "field": "aa.intelligenceIndex",
+      "from": 31.23,
+      "to": 31.37
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "deepseek-v4.1-flash-free",
+      "name": "DeepSeek V4.1 Flash 1214 Free",
+      "message": "DeepSeek V4.1 Flash 1214 Free Intelligence Index changed from 31.23 to 31.37.",
+      "field": "aa.intelligenceIndex",
+      "from": 31.23,
+      "to": 31.37
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "score",
+      "id": "mimo-v2.6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "message": "MiMo-V2.6-Pro Intelligence Index changed from 27.43 to 27.48.",
+      "field": "aa.intelligenceIndex",
+      "from": 27.43,
+      "to": 27.48
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "added",
+      "id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "message": "SubQ Savant 1.4 was added to Go."
+    },
+    {
+      "at": "2026-12-24T04:50:10.722Z",
+      "type": "removed",
+      "id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "message": "SubQ Savant 1.4 Free was removed."
+    },
     {
       "at": "2026-12-22T18:44:10.523Z",
       "type": "requests",
