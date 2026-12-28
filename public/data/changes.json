@@ -1,8 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:43:17.011Z",
+  "updatedAt": "2026-12-28T21:57:48.033Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-28T21:57:48.033Z",
+      "type": "allowance",
+      "id": "subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "message": "SubQ Savant 1.5 Go monthly allowance changed from $30 to $60.",
+      "field": "monthly.go",
+      "from": 30,
+      "to": 60
+    },
+    {
+      "at": "2026-12-28T21:57:48.033Z",
+      "type": "requests",
+      "id": "subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "message": "SubQ Savant 1.5 Go rate allowance changed from 7020 to 14000 requests / 5h.",
+      "field": "requests5h.go",
+      "from": 7020,
+      "to": 14000
+    },
+    {
+      "at": "2026-12-28T21:57:48.033Z",
+      "type": "allowance",
+      "id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "message": "SubQ Savant 1.4 Go monthly allowance changed from $30 to $60.",
+      "field": "monthly.go",
+      "from": 30,
+      "to": 60
+    },
+    {
+      "at": "2026-12-28T21:57:48.033Z",
+      "type": "requests",
+      "id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "message": "SubQ Savant 1.4 Go rate allowance changed from 7020 to 14000 requests / 5h.",
+      "field": "requests5h.go",
+      "from": 7020,
+      "to": 14000
+    },
     {
       "at": "2026-12-24T04:50:10.722Z",
       "type": "score",
