@@ -1,8 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T04:53:05.679Z",
+  "updatedAt": "2026-12-30T19:00:29.455Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-30T19:00:29.455Z",
+      "type": "allowance",
+      "id": "hy4",
+      "name": "Hy4",
+      "message": "Hy4 Go monthly allowance changed from $60 to $15.",
+      "field": "monthly.go",
+      "from": 60,
+      "to": 15
+    },
+    {
+      "at": "2026-12-30T19:00:29.455Z",
+      "type": "requests",
+      "id": "hy4",
+      "name": "Hy4",
+      "message": "Hy4 Go rate allowance changed from 2710 to 677 requests / 5h.",
+      "field": "requests5h.go",
+      "from": 2710,
+      "to": 677
+    },
+    {
+      "at": "2026-12-30T19:00:29.455Z",
+      "type": "added",
+      "id": "crux-alpha-free",
+      "name": "Crux-Alpha Free",
+      "message": "Crux-Alpha Free was added to the free tier."
+    },
     {
       "at": "2026-12-28T21:57:48.033Z",
       "type": "allowance",
