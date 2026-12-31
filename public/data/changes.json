@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T19:00:29.455Z",
+  "updatedAt": "2026-12-31T04:57:06.805Z",
   "baseline": false,
   "events": [
+    {
+      "at": "2026-12-31T04:57:06.805Z",
+      "type": "removed",
+      "id": "kimi-k3.1-pro-fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "message": "Kimi K3.1 Pro Fast was removed."
+    },
+    {
+      "at": "2026-12-31T04:57:06.805Z",
+      "type": "removed",
+      "id": "glm-5.3-fast",
+      "name": "GLM-5.3 Fast",
+      "message": "GLM-5.3 Fast was removed."
+    },
     {
       "at": "2026-12-30T19:00:29.455Z",
       "type": "allowance",
